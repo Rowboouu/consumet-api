@@ -31,7 +31,7 @@
         "axios": "^1.0.0",
         "chalk": "4.1.2",
         "cheerio": "1.0.0-rc.12",
-        "dotenv": "^16.0.3",
+        "dotenv": "^18.0.10",
         "fastify": "^4.10.2",
         "https-proxy-agent": "^7.0.2",
         "ioredis": "^5.2.4",
